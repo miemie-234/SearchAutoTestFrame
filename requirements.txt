@@ -1,0 +1,9 @@
+selenium>=4.24.0
+pytest>=8.0.0
+pyyaml>=6.0
+pytest-rerunfailures>=12.0
+# 可选：并发执行
+pytest-xdist>=3.6.1
+# gov_qa_tester.py 需要的额外依赖
+webdriver-manager>=4.0.0
+pandas>=2.0.0

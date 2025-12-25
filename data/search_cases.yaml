@@ -1,0 +1,12 @@
+cases:
+  - id: mayor
+    keyword: "市长"
+    expect:
+      url_contains: "qt="          # 简单断言（也可更精细）
+    screenshot: "{keyword}_首页搜索"
+
+  - id: edu
+    keyword: "教育"
+    expect:
+      url_contains: "qt="
+    screenshot: "教育_检索页"
